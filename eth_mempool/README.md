@@ -41,20 +41,19 @@ No go-ethereum. No external dependencies beyond the WebSocket library.
 2. Create an app — Ethereum, Mainnet
 3. Copy your API key
 
-` + "```" + `sh
+```sh
 export ALCHEMY_KEY=your_api_key_here
-` + "```" + `
-
+```
 ## Run
 
-` + "```" + `sh
+```sh
 go mod tidy
 go run main.go
-` + "```" + `
+```
 
 You will see transactions streaming in real time:
 
-` + "```" + `
+```
 hash:  0xf3011c7b...
 from:  0x505bde94...
 to:    0x75ba9a52...
@@ -62,7 +61,7 @@ value: 0.000000 ETH
 gas:   93410
 costo: ~0.00041823 ETH
 nonce: 50
-` + "```" + `
+```
 
 ## What each field means
 
