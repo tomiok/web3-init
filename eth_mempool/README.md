@@ -42,7 +42,7 @@ No go-ethereum. No external dependencies beyond the WebSocket library.
 3. Copy your API key
 
 ```sh
-export ALCHEMY_KEY=your_api_key_here
+export ALCHEMY_API_KEY=your_api_key_here
 ```
 ## Run
 
